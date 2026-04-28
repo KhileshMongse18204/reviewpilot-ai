@@ -1,0 +1,8 @@
+node_modules
+reviewpilot-backend/node_modules
+dist
+.env
+.env.local
+.env.production
+reviewpilot-backend/.env
+.DS_Store
